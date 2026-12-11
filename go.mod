@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/prometheus/client_golang v1.25.0
-	github.com/ubiquiti-community/go-unifi v1.43.2
+	github.com/ubiquiti-community/go-unifi v1.44.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 

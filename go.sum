@@ -32,8 +32,8 @@ github.com/prometheus/procfs v0.22.0 h1:6q9+/JL9IKAPbCmBrv9n5O5Ty3NKnciV5X7YGw0o
 github.com/prometheus/procfs v0.22.0/go.mod h1:CvmFr/GVhIjIvWJZW3tgkODBQMRIf0EyWMQLHCHab58=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
-github.com/ubiquiti-community/go-unifi v1.43.2 h1:FzW+K7pKkNXFZNu2otopZ8RkYgbMIRPHixe8F4+ICGQ=
-github.com/ubiquiti-community/go-unifi v1.43.2/go.mod h1:J5V3vunKO/VFIyIQuiT2il1lKy7bsOio6hOEY6/8gdE=
+github.com/ubiquiti-community/go-unifi v1.44.0 h1:f2GygESV3WadZseRPIaV6S1PTv0PBNhuG7AAjxztxvw=
+github.com/ubiquiti-community/go-unifi v1.44.0/go.mod h1:J5V3vunKO/VFIyIQuiT2il1lKy7bsOio6hOEY6/8gdE=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
 go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=
 go.yaml.in/yaml/v2 v2.4.4 h1:tuyd0P+2Ont/d6e2rl3be67goVK4R6deVxCUX5vyPaQ=
